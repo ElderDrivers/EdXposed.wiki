@@ -1,4 +1,5 @@
-# Welcome to the EdXposed wiki / 欢迎来到 EdXposed wiki
+# Welcome to the EdXposed wiki
+# 欢迎来到 EdXposed wiki
 
 It can help you to install or repair EdXposed, and solve some issues.
 
