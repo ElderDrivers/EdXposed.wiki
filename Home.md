@@ -16,7 +16,8 @@ If your issue is not mentioned, please submit in [Issues](https://github.com/Eld
 ## Chat group / 用户讨论群组
 
 - QQ Group: [855219808](https://jq.qq.com/?k=57IiX8R)
-- Telegram: [@Code_of_MeowCat](http://t.me/Code_of_MeowCat)
+- Telegram: [@Code_of_MeowCat](https://t.me/Code_of_MeowCat)
+- Telegram channel: [@EdXposed](https://t.me/EdXposed)
 
 ## Catalog / 目录
 
