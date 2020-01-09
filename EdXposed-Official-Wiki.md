@@ -1,5 +1,3 @@
-# 欢迎来到 EdXposed 官方 Wiki 页 / Welcome to EdXposed official wiki
-
 本Wiki可以帮助你安装及修复 EdXposed ，还可以解决一些问题
 
 如果你的问题没有被提到，请到 [Issues](https://github.com/ElderDrivers/EdXposed/issues) 提交
