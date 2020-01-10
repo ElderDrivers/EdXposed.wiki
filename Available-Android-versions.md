@@ -2,6 +2,8 @@
 
 ## Available
 
+### These version can use [EdXposed Framework](https://github.com/ElderDrivers/EdXposed)
+
 - Android Q (10, sdk29)
 - Android Pie (9, sdk28)
 - Android Oreo (8.1, sdk27)
