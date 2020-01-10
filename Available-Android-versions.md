@@ -11,7 +11,7 @@
 
 ## Unavailable
 
-### Only can use the [original Xposed (ART)](https://forum.xda-developers.com/showthread.php?t=3034811) [(Systemless-ly)](https://github.com/Magisk-Modules-Repo/xposed)
+### Only can use the [original Xposed (ART)](https://forum.xda-developers.com/showthread.php?t=3034811) [(Magisk Systemless-ly)](https://github.com/Magisk-Modules-Repo/xposed)
 
 - Android Nougat (7.1, sdk25)
 - Android Nougat (7.0, sdk24)
