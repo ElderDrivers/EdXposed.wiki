@@ -6,8 +6,8 @@
 
 - Android Q (10, sdk29)
 - Android Pie (9, sdk28)
-- Android Oreo (8.1, sdk27)
-- Android Oreo (8.0, sdk26)
+- Android Oreo (8.1, sdk27) (也可使用 ART Xposed)
+- Android Oreo (8.0, sdk26) (也可使用 ART Xposed)
 
 ## 不可使用
 
