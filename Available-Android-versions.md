@@ -19,7 +19,7 @@
 - Android Lollipop (5.1, sdk22)
 - Android Lollipop (5.0, sdk21)
 
-### Only can use the [original Xposed (Dalvik)](https://repo.xposed.info/module/de.robv.android.xposed.installer)
+### Only can use the [original Xposed (Dalvik)](https://repo.xposed.info/module/de.robv.android.xposed.installer) [(Magisk Systemless-ly)](https://github.com/Magisk-Modules-Repo/xposed_dalvik)
 
 - Android KitKat (4.4W, sdk20)
 - Android KitKat (4.4, sdk19)
