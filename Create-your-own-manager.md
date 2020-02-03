@@ -15,7 +15,7 @@ You can fork and modify it at will, or you can create your own companion applica
 - Open source with GPL-v3.0 (Even if you don't fork our companion application)
 - Package name is `org.meowcat.edxposed.manager` (Otherwise EdXposed will not recognize your companion application)
 - Application name is `EdXposed Manager`
-- Support any online CI (You can use (https://ci.appveyor.com/)[AppVeyor CI] or other online CI)
+- Support any online CI (You can use [AppVeyor CI](https://ci.appveyor.com/) or other online CI)
 
 ## Release
 
