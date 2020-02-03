@@ -6,7 +6,7 @@ EdXposed need a companion application to work properly.
 
 Our companion application is named EdXposed Manager, and open source with GPL-v3.0 licence.
 
-Link: (https://github.com/ElderDrivers/EdXposedManager)[https://github.com/ElderDrivers/EdXposedManager]
+Link: [https://github.com/ElderDrivers/EdXposedManager](https://github.com/ElderDrivers/EdXposedManager)
 
 You can fork and modify it at will, or you can create your own companion application, but you need to follow these rules.
 
@@ -15,11 +15,11 @@ You can fork and modify it at will, or you can create your own companion applica
 - Open source with GPL-v3.0 (Even if you don't fork our companion application)
 - Package name is `org.meowcat.edxposed.manager` (Otherwise EdXposed will not recognize your companion application)
 - Application name is `EdXposed Manager`
-- Support any online CI (You can use (AppVeyor CI)[https://ci.appveyor.com/] or other online CI)
+- Support any online CI (You can use (https://ci.appveyor.com/)[AppVeyor CI] or other online CI)
 
 ## Release
 
-If your app meets the above rules and works properly, please create a issue in (https://github.com/ElderDrivers/EdXposedManager)[https://github.com/ElderDrivers/EdXposedManager], use `[CompanionRequest]` prefix in issue title, and provide your companion application's source repository url.
+If your app meets the above rules and works properly, please create a issue in [https://github.com/ElderDrivers/EdXposedManager/issues](https://github.com/ElderDrivers/EdXposedManager/issues), use `[CompanionRequest]` prefix in issue title, and provide your companion application's source repository url.
 
 I will send an APK using my signature under the issue. (Other signatures will not be installed by normal methods)
 
