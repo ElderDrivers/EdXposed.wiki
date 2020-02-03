@@ -4,7 +4,7 @@
 
 EdXposed need a companion application to work properly.
 
-Our companion application is named EdXposed Manager, and open source with GPL-v3.0.
+Our companion application is named EdXposed Manager, and open source with GPL-v3.0 licence.
 
 Link: (https://github.com/ElderDrivers/EdXposedManager)[https://github.com/ElderDrivers/EdXposedManager]
 
