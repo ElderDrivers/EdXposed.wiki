@@ -8,6 +8,8 @@ Our companion application is named EdXposed Manager, and open source with GPL-v3
 
 Link: [https://github.com/ElderDrivers/EdXposedManager](https://github.com/ElderDrivers/EdXposedManager)
 
+(stub is the minimal Manager implementation)
+
 You can fork and modify it at will, or you can create your own companion application, but you need to follow these rules.
 
 ## Rules
@@ -15,12 +17,3 @@ You can fork and modify it at will, or you can create your own companion applica
 - Open source with GPL-v3.0 (Even if you don't fork our companion application)
 - Package name is `org.meowcat.edxposed.manager` or `de.robv.android.xposed.installer` (Otherwise EdXposed will not recognize your companion application)
 - Application name is `EdXposed Manager`
-- Support any online CI (You can use [AppVeyor CI](https://ci.appveyor.com/) or other online CI)
-
-## Release
-
-If your app meets the above rules and works properly, please create a issue in [https://github.com/ElderDrivers/EdXposedManager/issues](https://github.com/ElderDrivers/EdXposedManager/issues), use `[CompanionRequest]` prefix in issue title, and provide your companion application's source repository url.
-
-I will send an APK using my signature under the issue. (Other signatures will not be installed by normal methods)
-
-All updates require a new request to ensure that there is no malicious code.
