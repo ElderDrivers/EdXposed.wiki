@@ -4,6 +4,8 @@
 
 Android NDK (add the directory with `ndk-build` to `PATH`)
 
+The zip executable for Windows can be downloaded from [here](http://gnuwin32.sourceforge.net/packages/zip.htm)
+
 ## Build
 
 Execute task `:edxp-core:zip[Yahfa|Sandhook]Release` to build flashable zip for **corresponding variant**.
