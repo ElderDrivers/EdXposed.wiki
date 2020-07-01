@@ -7,8 +7,8 @@
 - Android R (11, sdk30)
 - Android Q (10, sdk29)
 - Android Pie (9, sdk28)
-- Android Oreo (8.1, sdk27) (也可使用 原版 Xposed ART 和 Dreamland)
-- Android Oreo (8.0, sdk26) (也可使用 原版 Xposed ART 和 Dreamland)
+- Android Oreo (8.1, sdk27) (也可使用 原版 Xposed (ART) 和 Dreamland)
+- Android Oreo (8.0, sdk26) (也可使用 原版 Xposed (ART) 和 Dreamland)
 
 ## 不可使用
 
@@ -29,13 +29,28 @@
 - Android KitKat (4.4, sdk19)
 - Android JellyBean (4.3, sdk18)
 - Android JellyBean (4.2, sdk17)
+
+### 您仅可使用 [原版 Xposed (Dalvik)](https://repo.xposed.info/module/de.robv.android.xposed.installer)
+
 - Android JellyBean (4.1, sdk16)
 - Android IceCreamSandwich (4.0, sdk15)
 - Android IceCreamSandwich (4.0, sdk14)
 
 ### 您仅可使用 [移植的 Xposed (Gingerbread)](https://forum.xda-developers.com/xposed/xposed-ported-to-gingerbread-update-to-t2739034)
 
-- Android Gingerbread (2.3, sdk10)
-- Android Gingerbread (2.3, sdk9)
+- Android GingerBread (2.3, sdk10)
+- Android GingerBread (2.3, sdk9)
 
-// TODO: Dreamland for Android Nougat and Oreo
+### 您无法使用 Xposed
+
+- Android HoneyComb (3.2, sdk13)
+- Android HoneyComb (3.1, sdk12)
+- Android HoneyComb (3.0, sdk11)
+- Android Froyo (2.2, sdk8)
+- Android Eclair (2.1, sdk7)
+- Android Eclair (2.0, sdk6)
+- Android Eclair (2.0, sdk5)
+- Android Dount (1.6, sdk4)
+- Android CupCake (1.5, sdk3)
+- Android Base (1.1, sdk2)
+- Android Base (1.0, sdk1)
