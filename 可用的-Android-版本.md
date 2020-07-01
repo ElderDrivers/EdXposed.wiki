@@ -12,7 +12,7 @@
 
 ## 不可使用
 
-### 您可使用 [原版 Xposed (ART)](https://forum.xda-developers.com/showthread.php?t=3034811) [(Magisk Systemless-ly)](https://github.com/Magisk-Modules-Repo/xposed) 和 [Dreamland](https://github.com/canyie/Dreamland/releases)
+### 您仅可使用 [原版 Xposed (ART)](https://forum.xda-developers.com/showthread.php?t=3034811) [(Magisk Systemless-ly)](https://github.com/Magisk-Modules-Repo/xposed) 和 [Dreamland](https://github.com/canyie/Dreamland/releases)
 
 - Android Nougat (7.1, sdk25)
 - Android Nougat (7.0, sdk24)
