@@ -2,7 +2,7 @@
 
 ## Introduction
 
-EdXposed need a companion application to work properly.
+EdXposed need a companion application to work better.
 
 Our companion application is named EdXposed Manager, and open source with GPL-v3.0 licence.
 
@@ -15,4 +15,4 @@ You can fork and modify it at will, or you can create your own companion applica
 ## Rules
 
 - Open source with GPL-v3.0 (Even if you don't fork our companion application)
-- Package name is `org.meowcat.edxposed.manager` or `de.robv.android.xposed.installer` (Otherwise EdXposed will not recognize your companion application)
+- Package name is `org.meowcat.edxposed.manager` or `de.robv.android.xposed.installer`(Not recommended), otherwise EdXposed will not recognize your companion application
