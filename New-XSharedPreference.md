@@ -92,7 +92,7 @@ public class XposedInit implements IXposedHookLoadPackage, IXposedHookZygoteInit
 
     @Override
     public void handleInitPackageResources(XC_InitPackageResources.InitPackageResourcesParam resparam) {
-        // simliar to handleLoadPackage
+        // similar to handleLoadPackage
     }
 }
 ```
@@ -152,7 +152,7 @@ class XposedInit : IXposedHookLoadPackage, IXposedHookZygoteInit, IXposedHookIni
     }
 
     override fun handleInitPackageResources(resparam: XC_InitPackageResources.InitPackageResourcesParam) {
-        // simliar to handleLoadPackage
+        // similar to handleLoadPackage
     }
 }
 ```
