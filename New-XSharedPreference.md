@@ -4,7 +4,7 @@ Since EdXposed API 93, a new `XSharedPreference` is provided targeted for module
 
 
 ### For the module
-When enabled, EdXposed will automatically hook `ContextImpl.getPreferencesDir()` so that your `Context.getSharedPreference` and `PreferenceFragment` could work without further modification. Also, EdXposed hooks `ContextImpl.checkMode(int)` so that you can easily get a world readable shared preference by passing `Context.MODE_WORLD_READABLE` to `Context.getSharedPreferences`.
+When enabled, EdXposed will automatically hook `ContextImpl.getPreferencesDir()` so that your `Context.getSharedPreferences` and `PreferenceFragment` could work without further modification. Also, EdXposed hooks `ContextImpl.checkMode(int)` so that you can easily get a world readable shared preference by passing `Context.MODE_WORLD_READABLE` to `Context.getSharedPreferences`.
 
 If you are using `xposedsharedprefs` meta-data to indicate your module will use this new feature, you probably want to ensure this feature is working properly. The following code snippet will do the magic:
 <details>
