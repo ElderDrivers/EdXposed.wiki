@@ -4,11 +4,11 @@
 
 ### 这些版本可以使用 [EdXposed 框架](https://github.com/ElderDrivers/EdXposed)
 
-- Android R (11, sdk30)
-- Android Q (10, sdk29)
+- Android Red Velvet Cake (11, sdk30)
+- Android Queen Cake (10, sdk29)
 - Android Pie (9, sdk28)
-- Android Oreo (8.1, sdk27) (也可使用 原版 Xposed (ART) 和 Dreamland)
-- Android Oreo (8.0, sdk26) (也可使用 原版 Xposed (ART) 和 Dreamland)
+- Android Oreo (8.1, sdk27)
+- Android Oreo (8.0, sdk26)
 
 ## 不可使用
 
