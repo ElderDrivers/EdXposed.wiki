@@ -4,11 +4,11 @@
 
 ### These version can use [EdXposed Framework](https://github.com/ElderDrivers/EdXposed)
 
-- Android R (11, sdk30)
-- Android Q (10, sdk29)
+- Android Red Velvet Cake (11, sdk30)
+- Android Queen Cake (10, sdk29)
 - Android Pie (9, sdk28)
-- Android Oreo (8.1, sdk27) (can use original Xposed (ART) and Dreamland too)
-- Android Oreo (8.0, sdk26) (can use original Xposed (ART) and Dreamland too)
+- Android Oreo (8.1, sdk27)
+- Android Oreo (8.0, sdk26)
 
 ## Unavailable
 
