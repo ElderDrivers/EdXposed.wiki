@@ -4,9 +4,24 @@ Since EdXposed API 93, a new `XSharedPreference` is provided targeted for module
 
 
 ### For the moulde
-When enabled, EdXposed will automatically hook `ContextImpl.getPreferencesDir()` so that your `Context.getSharedPreference` and `PreferenceFragment` could work without further modification. Also, EdXposed hooks `ContextImpl.checkMode(int)` so that you can easily get a world readable shared preference by passing `Context.MODE_WORLD_READABLE` to `Context.getSharedPrefence`.
+When enabled, EdXposed will automatically hook `ContextImpl.getPreferencesDir()` so that your `Context.getSharedPreference` and `PreferenceFragment` could work without further modification. Also, EdXposed hooks `ContextImpl.checkMode(int)` so that you can easily get a world readable shared preference by passing `Context.MODE_WORLD_READABLE` to `Context.getSharedPreference`.
 
-If you are using `xposedsharedprefs` to indicate your module will use this new feature, you probably want to ensure this feature is working properly. The following kotlin code snippet will do the magic:
+If you are using `xposedsharedprefs` to indicate your module will use this new feature, you probably want to ensure this feature is working properly. The following code snippet will do the magic:
+<details>
+<summary>Java</summary>
+
+```java
+SharedPreferences pref;
+try {
+    pref = context.getSharedPreference(MY_PREF_NAME, Context.MODE_WORLD_READABLE);
+} catch (SecurityException ignored) {
+    // The new XSharedPreference is not enabled or module's not loading
+    pref = null; // other fallback, if any
+}
+```
+</details>
+<details>
+<summary>Kotlin</summary>
 
 ```kotlin
 val pref = try {
@@ -16,20 +31,80 @@ val pref = try {
     null // other fallback, if any
 }
 ```
+</details>
 
 Notice that EdXposed will help you to make the preference world readable if and only if you are getting preference in mode `Context.MODE_WORLD_READABLE`.
 
 ### For the hooked app
 
-To read the preference from the hooked app, you can simply use `	XSharedPreferences(String packageName)` or `XSharedPreferences(String packageName, String prefFileName)` to retrieve the preference. Notice that you cannot use the `XSharedPreferences(File prefFile)` because the preference file is stored in a random directory.
+To read the preference from the hooked app, you can simply use `XSharedPreferences(String packageName)` or `XSharedPreferences(String packageName, String prefFileName)` to retrieve the preference. Notice that you cannot use the `XSharedPreferences(File prefFile)` because the preference file is stored in a random directory.
 
 You should check the permission before you read anything from the module. You should also load the preference if you need it. Try to split the preference file to multiple files for different purposes. Here's an example:
+
+<details>
+<summary>Java</summary>
+
+```java
+public class XposedInit implements IXposedHookLoadPackage, IXposedHookZygoteInit, IXposedHookInitPackageResources {
+
+    private static SharedPreferences getPref(String path) {
+        SharedPreferences pref = new XSharedPreference(BuildConfig.APPLICATION_ID, path);
+        return pref.getFile().canRead() ? pref : null;
+    }
+
+    @Override
+    public void initZygote(IXposedHookZygoteInit.StartupParam startupParam) {
+        SharedPreferences pref = getPref("zygote_conf");
+        if (pref != null) {
+            // do things with it
+        } else {
+            Log.e(TAG, "Cannot load pref for zygote properly");
+        }
+    }
+
+    @Override
+    public void handleLoadPackage(XC_LoadPackage.LoadPackageParam lpparam) {
+        SharedPreferences pref;
+        switch (lpparam.packageName) {
+            case PACKAGE_NAME_A:
+                pref = getPref("a_conf");
+                if (pref != null) {
+                    // do things with it for A
+                } else {
+                    Log.e(TAG, "Cannot load pref for A properly");
+                }
+                break;
+            case PACKAGE_NAME_B:
+                pref = getPref("b_conf");
+                if (pref != null) {
+                    // do things with it for B
+                } else {
+                    Log.e(TAG, "Cannot load pref for B properly");
+                }
+                break;
+            case BuildConfig.APPLICATION_ID:
+                // hook myself
+                break;
+            default:
+                // skip
+        }
+    }
+
+    @Override
+    public void handleInitPackageResources(XC_InitPackageResources.InitPackageResourcesParam resparam) {
+        // simliar to handleLoadPackage
+    }
+}
+```
+</details>
+<details>
+<summary>Kotlin</summary>
 
 ```kotlin
 class XposedInit : IXposedHookLoadPackage, IXposedHookZygoteInit, IXposedHookInitPackageResources {
 
     companion object {
-        fun getPref(path: String) : SharedPreference? {
+        fun getPref(path: String) : SharedPreferences? {
             val pref = XSharedPreference(BuildConfig.APPLICATION_ID, path)
             return if(pref.file.canRead()) pref else null
         }
@@ -80,6 +155,5 @@ class XposedInit : IXposedHookLoadPackage, IXposedHookZygoteInit, IXposedHookIni
         // simliar to handleLoadPackage
     }
 }
-
-
 ```
+</details>
