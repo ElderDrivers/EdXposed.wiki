@@ -1,12 +1,12 @@
 ## New XSharedPreference
 
-Since EdXposed API 93, a new `XSharedPreference` is provided targeted for modules with sdk > 27. Modules developers can enable this new `XSharedPreference` support by modifying the metadata of your modules to set `xposedminversion` to 93 or above, or add `xposedsharedprefs`.
+Since EdXposed API 93, a new `XSharedPreference` is provided targeted for modules with sdk > 27. Modules developers can enable this new `XSharedPreference` support by modifying the meta-data of your modules to set `xposedminversion` to 93 or above, or add `xposedsharedprefs` meta-data.
 
 
 ### For the moulde
 When enabled, EdXposed will automatically hook `ContextImpl.getPreferencesDir()` so that your `Context.getSharedPreference` and `PreferenceFragment` could work without further modification. Also, EdXposed hooks `ContextImpl.checkMode(int)` so that you can easily get a world readable shared preference by passing `Context.MODE_WORLD_READABLE` to `Context.getSharedPreference`.
 
-If you are using `xposedsharedprefs` to indicate your module will use this new feature, you probably want to ensure this feature is working properly. The following code snippet will do the magic:
+If you are using `xposedsharedprefs` meta-data to indicate your module will use this new feature, you probably want to ensure this feature is working properly. The following code snippet will do the magic:
 <details>
 <summary>Java</summary>
 
