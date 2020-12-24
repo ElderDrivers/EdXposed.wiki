@@ -1,6 +1,6 @@
-## New XSharedPreference
+## New XSharedPreferences
 
-Since EdXposed API 93, a new `XSharedPreference` is provided targeted for modules with sdk > 27. Modules developers can enable this new `XSharedPreference` support by modifying the meta-data of your modules to set `xposedminversion` to 93 or above, or add `xposedsharedprefs` meta-data.
+Since EdXposed API 93, a new `XSharedPreferences` is provided targeted for modules with sdk > 27. Modules developers can enable this new `XSharedPreferences` support by modifying the meta-data of your modules to set `xposedminversion` to 93 or above, or add `xposedsharedprefs` meta-data.
 
 
 ### For the module
@@ -15,7 +15,7 @@ SharedPreferences pref;
 try {
     pref = context.getSharedPreference(MY_PREF_NAME, Context.MODE_WORLD_READABLE);
 } catch (SecurityException ignored) {
-    // The new XSharedPreference is not enabled or module's not loading
+    // The new XSharedPreferences is not enabled or module's not loading
     pref = null; // other fallback, if any
 }
 ```
@@ -27,7 +27,7 @@ try {
 val pref = try {
     context.getSharedPreference(MY_PREF_NAME, Context.MODE_WORLD_READABLE)
 } catch (e: SecurityException) {
-    // The new XSharedPreference is not enabled or module's not loading
+    // The new XSharedPreferences is not enabled or module's not loading
     null // other fallback, if any
 }
 ```
@@ -48,7 +48,7 @@ You should check the permission before you read anything from the module. You sh
 public class XposedInit implements IXposedHookLoadPackage, IXposedHookZygoteInit, IXposedHookInitPackageResources {
 
     private static SharedPreferences getPref(String path) {
-        SharedPreferences pref = new XSharedPreference(BuildConfig.APPLICATION_ID, path);
+        SharedPreferences pref = new XSharedPreferences(BuildConfig.APPLICATION_ID, path);
         return pref.getFile().canRead() ? pref : null;
     }
 
@@ -105,7 +105,7 @@ class XposedInit : IXposedHookLoadPackage, IXposedHookZygoteInit, IXposedHookIni
 
     companion object {
         fun getPref(path: String) : SharedPreferences? {
-            val pref = XSharedPreference(BuildConfig.APPLICATION_ID, path)
+            val pref = XSharedPreferences(BuildConfig.APPLICATION_ID, path)
             return if(pref.file.canRead()) pref else null
         }
 
