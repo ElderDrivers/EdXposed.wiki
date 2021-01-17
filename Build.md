@@ -8,7 +8,7 @@ The zip executable for Windows can be downloaded from [here](http://gnuwin32.sou
 
 ## Build
 
-Execute task `:edxp-core:zip[Yahfa|Sandhook]Release` to build flashable zip for **corresponding variant**.
+Execute task `:edxp-core:zip[Release/Debug]` to build flashable zip.
 
 The built file will be under `edxp-core/release/` folder.
 
