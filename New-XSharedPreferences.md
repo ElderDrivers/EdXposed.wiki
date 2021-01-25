@@ -13,7 +13,7 @@ If you are using `xposedsharedprefs` meta-data to indicate your module will use 
 ```java
 SharedPreferences pref;
 try {
-    pref = context.getSharedPreference(MY_PREF_NAME, Context.MODE_WORLD_READABLE);
+    pref = context.getSharedPreferences(MY_PREF_NAME, Context.MODE_WORLD_READABLE);
 } catch (SecurityException ignored) {
     // The new XSharedPreferences is not enabled or module's not loading
     pref = null; // other fallback, if any
@@ -25,7 +25,7 @@ try {
 
 ```kotlin
 val pref = try {
-    context.getSharedPreference(MY_PREF_NAME, Context.MODE_WORLD_READABLE)
+    context.getSharedPreferences(MY_PREF_NAME, Context.MODE_WORLD_READABLE)
 } catch (e: SecurityException) {
     // The new XSharedPreferences is not enabled or module's not loading
     null // other fallback, if any
