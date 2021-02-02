@@ -25,4 +25,5 @@ If your issue is not mentioned, please submit in [Issues Tracker](https://github
 ### For Developers / 开发者
 - [Build](https://github.com/ElderDrivers/EdXposed/wiki/Build) / [构建](https://github.com/ElderDrivers/EdXposed/wiki/%E6%9E%84%E5%BB%BA)
 - [New XSharedPreferences](https://github.com/ElderDrivers/EdXposed/wiki/New-XSharedPreferences)
+- [Module Activation Scope](https://github.com/ElderDrivers/EdXposed/wiki/Module-Activation-Scope)
 - [Create your own manager](https://github.com/ElderDrivers/EdXposed/wiki/Create-your-own-manager) / [创建自己的管理器](https://github.com/ElderDrivers/EdXposed/wiki/%E5%88%9B%E5%BB%BA%E8%87%AA%E5%B7%B1%E7%9A%84%E7%AE%A1%E7%90%86%E5%99%A8)
