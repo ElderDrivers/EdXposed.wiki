@@ -36,7 +36,7 @@
 - Android IceCreamSandwich (4.0, sdk15)
 - Android IceCreamSandwich (4.0, sdk14)
 
-### 您仅可使用 [移植的 Xposed (Gingerbread)](https://forum.xda-developers.com/xposed/xposed-ported-to-gingerbread-update-to-t2739034)
+### 您仅可使用 [移植的 Xposed (Gingerbread)](https://forum.xda-developers.com/t/xposed-framework-for-gingerbread.2739034/)
 
 - Android GingerBread (2.3, sdk10)
 - Android GingerBread (2.3, sdk9)
