@@ -36,7 +36,7 @@
 - Android IceCreamSandwich (4.0, sdk15)
 - Android IceCreamSandwich (4.0, sdk14)
 
-### Only can use the [ported Xposed (Gingerbread)](https://forum.xda-developers.com/xposed/xposed-ported-to-gingerbread-update-to-t2739034)
+### Only can use the [ported Xposed (Gingerbread)](https://forum.xda-developers.com/t/xposed-framework-for-gingerbread.2739034/)
 
 - Android Gingerbread (2.3, sdk10)
 - Android Gingerbread (2.3, sdk9)
